@@ -4,36 +4,90 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Bhanu Agarwal | NLP & Python Projects</title>
+  <title>Bhanu Agarwal | NLP, RAG & Data Engineering</title>
 
   <meta
     name="description"
-    content="Bhanu Agarwal, M.Sc. Natural Language Processing student at the University of Trier. Projects in search, text processing, evaluation, and data analytics."
+    content="Bhanu Agarwal, M.Sc. Natural Language Processing student at the University of Trier. Python, SQL, RAG/LLM evaluation, ETL and data-quality projects."
   >
   <meta name="theme-color" content="#f5f7fb">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bhanu Agarwal | NLP & Python Projects">
+  <meta property="og:title" content="Bhanu Agarwal | NLP, RAG & Data Engineering">
   <meta
     property="og:description"
-    content="Projects, experience, and education in natural language processing and Python data analysis."
+    content="Projects, experience, and education in natural language processing, retrieval-augmented generation, and data engineering."
   >
   <meta property="og:url" content="https://bhanu613.github.io/">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bhanu Agarwal",
+    "url": "https://bhanu613.github.io/",
+    "email": "mailto:bhanuagarwal841@gmail.com",
+    "jobTitle": "M.Sc. NLP Student",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Trier"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Trier",
+      "addressCountry": "DE"
+    },
+    "sameAs": [
+      "https://github.com/bhanu613",
+      "https://www.linkedin.com/in/agarwalbhanu"
+    ],
+    "knowsAbout": [
+      "Natural Language Processing",
+      "Retrieval-Augmented Generation",
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Quality",
+      "Machine Learning Evaluation"
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      color-scheme: dark;
+      color-scheme: light dark;
 
-      --background: #111827;
-      --surface: #192437;
-      --surface-alt: #213047;
-      --text: #edf2f7;
-      --muted: #b9c5d6;
-      --accent: #95e1cd;
-      --accent-hover: #bcf3e5;
-      --border: #394b64;
-      --radius: 16px;
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --surface-alt: #edf3ff;
+      --text: #17243b;
+      --muted: #48566b;
+      --accent: #1d4ed8;
+      --accent-hover: #173ea5;
+      --border: #ccd6e5;
+      --badge-bg: #e6f0ff;
+      --badge-text: #1d4ed8;
+      --warn-bg: #fff4e5;
+      --warn-text: #8a4b00;
+      --radius: 8px;
       --max-width: 1080px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111827;
+        --surface: #192437;
+        --surface-alt: #213047;
+        --text: #edf2f7;
+        --muted: #b9c5d6;
+        --accent: #95e1cd;
+        --accent-hover: #bcf3e5;
+        --border: #394b64;
+        --badge-bg: #22354f;
+        --badge-text: #95e1cd;
+        --warn-bg: #3a2e1e;
+        --warn-text: #f4c98b;
+      }
     }
 
     * {
@@ -42,23 +96,21 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 105px;
+      scroll-padding-top: 96px;
     }
 
     body {
       margin: 0;
       background: var(--background);
       color: var(--text);
-      font-family:
-        system-ui, -apple-system, BlinkMacSystemFont,
-        "Segoe UI", sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       font-size: 16px;
-      line-height: 1.7;
+      line-height: 1.65;
     }
 
     a {
       color: var(--accent);
-      text-underline-offset: 4px;
+      text-underline-offset: 3px;
       overflow-wrap: anywhere;
     }
 
@@ -69,7 +121,7 @@
     a:focus-visible,
     summary:focus-visible {
       outline: 3px solid var(--accent);
-      outline-offset: 5px;
+      outline-offset: 4px;
     }
 
     img {
@@ -78,43 +130,42 @@
       height: auto;
     }
 
-    h1,
-    h2,
-    h3 {
-      line-height: 1.2;
-      letter-spacing: -0.025em;
-      text-wrap: balance;
+    h1, h2, h3 {
+      line-height: 1.25;
+      margin-top: 0;
     }
 
     h1 {
-      margin: 12px 0 18px;
-      font-size: clamp(2.8rem, 7vw, 4.7rem);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 6vw, 3.8rem);
+      margin: 10px 0 14px;
     }
 
     h2 {
-      margin: 0 0 24px;
-      font-size: clamp(1.8rem, 4vw, 2.3rem);
+      font-size: clamp(1.65rem, 4vw, 2rem);
+      margin-bottom: 20px;
     }
 
     h3 {
-      margin: 0 0 12px;
-      font-size: 1.3rem;
+      font-size: 1.2rem;
+      margin-bottom: 8px;
     }
 
     p {
-      margin: 0 0 16px;
+      margin: 0 0 14px;
     }
 
     ul {
-      padding-left: 22px;
+      padding-left: 20px;
+      margin: 12px 0;
     }
 
     li + li {
-      margin-top: 8px;
+      margin-top: 6px;
     }
 
     .container {
-      width: min(var(--max-width), calc(100% - 40px));
+      width: min(var(--max-width), calc(100% - 36px));
       margin-inline: auto;
     }
 
@@ -122,18 +173,33 @@
       color: var(--muted);
     }
 
-    .eyebrow {
-      margin: 0 0 12px;
-      color: var(--accent);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
     .small {
       color: var(--muted);
-      font-size: 0.87rem;
+      font-size: 0.88rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      vertical-align: middle;
+      margin-left: 6px;
+    }
+
+    .badge-progress {
+      background: var(--warn-bg);
+      color: var(--warn-text);
     }
 
     .skip-link {
@@ -141,9 +207,9 @@
       top: -100px;
       left: 16px;
       z-index: 100;
-      padding: 12px 18px;
+      padding: 10px 16px;
       background: var(--accent);
-      color: var(--background);
+      color: #ffffff;
     }
 
     .skip-link:focus {
@@ -154,7 +220,7 @@
       position: sticky;
       top: 0;
       z-index: 10;
-      background: var(--background);
+      background: var(--surface);
       border-bottom: 1px solid var(--border);
     }
 
@@ -162,14 +228,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
-      min-height: 76px;
-      padding-block: 14px;
+      gap: 20px;
+      min-height: 68px;
+      padding-block: 12px;
     }
 
     .brand {
       color: var(--text);
-      font-weight: 750;
+      font-weight: 700;
       text-decoration: none;
       white-space: nowrap;
     }
@@ -177,11 +243,11 @@
     .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 20px;
+      gap: 8px 18px;
       margin: 0;
       padding: 0;
       list-style: none;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
     }
 
     .nav-links li + li {
@@ -189,75 +255,76 @@
     }
 
     .nav-links a {
-      color: var(--muted);
+      color: var(--text);
       text-decoration: none;
     }
 
     .nav-links a:hover {
       color: var(--accent);
+      text-decoration: underline;
     }
 
     .hero {
-      max-width: 850px;
-      padding-block: 84px 54px;
+      max-width: 860px;
+      padding-block: 58px 34px;
     }
 
     .hero-subtitle {
       max-width: 760px;
-      font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+      font-size: clamp(1.12rem, 2.2vw, 1.35rem);
     }
 
     .hero-description {
-      max-width: 700px;
+      max-width: 740px;
       color: var(--muted);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
     }
 
     .actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 22px;
+      gap: 10px;
+      margin-top: 18px;
     }
 
     .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 46px;
-      padding: 10px 18px;
+      min-height: 42px;
+      padding: 8px 16px;
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 6px;
       background: var(--surface);
-      color: var(--text);
-      font-size: 0.93rem;
-      font-weight: 650;
+      color: var(--accent);
+      font-size: 0.92rem;
+      font-weight: 600;
       text-decoration: none;
     }
 
     .button:hover {
-      border-color: var(--accent);
-      color: var(--accent);
+      background: var(--surface-alt);
+      color: var(--accent-hover);
     }
 
     .button.primary {
       border-color: var(--accent);
       background: var(--accent);
-      color: var(--background);
+      color: #ffffff;
     }
 
     .button.primary:hover {
       border-color: var(--accent-hover);
       background: var(--accent-hover);
-      color: var(--background);
+      color: #ffffff;
     }
 
     section {
-      padding-block: 42px;
+      padding-block: 34px;
     }
 
     .card {
-      padding: 28px;
+      padding: 24px;
       border: 1px solid var(--border);
       border-radius: var(--radius);
       background: var(--surface);
@@ -269,28 +336,30 @@
 
     .project-grid,
     .skills-grid,
-    .screenshot-grid {
+    .screenshot-grid,
+    .two-col {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
+      gap: 20px;
     }
 
-    .project-grid {
-      margin-top: 22px;
+    .project-grid,
+    .two-col {
+      margin-top: 20px;
     }
 
     .tags {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 18px 0;
+      margin: 14px 0;
       padding: 0;
       list-style: none;
     }
 
     .tags li {
       margin: 0;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border: 1px solid var(--border);
       border-radius: 6px;
       background: var(--surface-alt);
@@ -298,15 +367,11 @@
       font-size: 0.78rem;
     }
 
-    .project-points {
-      margin-block: 18px;
-    }
-
     details {
-      margin-top: 22px;
-      padding: 16px 18px;
+      margin-top: 16px;
+      padding: 12px 15px;
       border: 1px solid var(--border);
-      border-radius: 9px;
+      border-radius: 6px;
       background: var(--background);
     }
 
@@ -317,54 +382,44 @@
     }
 
     details p {
-      margin: 14px 0 0;
+      margin: 10px 0 0;
     }
 
     .screenshot-grid {
-      margin-top: 26px;
+      margin-top: 18px;
     }
 
     figure {
       margin: 0;
       overflow: hidden;
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 8px;
       background: var(--background);
     }
 
-    figure a {
-      display: block;
-    }
-
-    figure img {
-      width: 100%;
-    }
-
     figcaption {
-      padding: 12px 14px;
+      padding: 9px 12px;
       color: var(--muted);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
     }
 
     .additional-project {
-      margin-top: 22px;
-      padding: 22px 26px;
+      margin-top: 20px;
+      padding: 20px 24px;
       border: 1px solid var(--border);
       border-radius: var(--radius);
-    }
-
-    .additional-project p:last-child {
-      margin-bottom: 0;
+      background: var(--surface);
     }
 
     .date {
-      margin-bottom: 8px;
-      color: var(--accent);
-      font-size: 0.86rem;
+      margin-bottom: 6px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
     }
 
     .organisation {
-      margin-bottom: 14px;
+      margin-bottom: 10px;
       color: var(--muted);
     }
 
@@ -374,7 +429,7 @@
     }
 
     .education-item {
-      padding-block: 22px;
+      padding-block: 18px;
     }
 
     .education-item:first-child {
@@ -389,19 +444,14 @@
       border-top: 1px solid var(--border);
     }
 
-    .education-item p:last-child,
-    .skill-card p:last-child {
-      margin-bottom: 0;
-    }
-
     .resume-panel,
     .contact-panel {
-      padding: 30px;
+      padding: 26px;
     }
 
     .site-footer {
-      margin-top: 36px;
-      padding-block: 26px;
+      margin-top: 26px;
+      padding-block: 22px;
       border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 0.85rem;
@@ -411,58 +461,48 @@
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
     }
 
     @media (max-width: 850px) {
       .navigation {
         align-items: flex-start;
         flex-direction: column;
-        gap: 10px;
+        gap: 8px;
       }
 
       html {
-        scroll-padding-top: 150px;
+        scroll-padding-top: 140px;
       }
     }
 
     @media (max-width: 700px) {
       .hero {
-        padding-block: 52px 30px;
+        padding-block: 40px 24px;
       }
 
       .project-grid,
       .skills-grid,
-      .screenshot-grid {
+      .screenshot-grid,
+      .two-col {
         grid-template-columns: 1fr;
       }
 
       section {
-        padding-block: 30px;
+        padding-block: 24px;
       }
     }
 
     @media (max-width: 480px) {
       .container {
-        width: calc(100% - 28px);
+        width: calc(100% - 26px);
       }
 
       .card,
       .resume-panel,
       .contact-panel,
       .additional-project {
-        padding: 21px;
-      }
-
-      .nav-links {
-        gap: 8px 14px;
-        font-size: 0.85rem;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
+        padding: 18px;
       }
     }
 
@@ -488,145 +528,25 @@
 
       .hero,
       section {
-        padding-block: 18px;
+        padding-block: 14px;
       }
 
       .project-grid,
-      .skills-grid {
+      .skills-grid,
+      .two-col {
         display: block;
       }
 
       .card,
       .additional-project {
-        margin-bottom: 16px;
+        margin-bottom: 14px;
         break-inside: avoid;
       }
 
-      .button {
-        background: #ffffff;
-        color: #175c50;
-      }
-
+      .button,
       .button.primary {
         background: #ffffff;
         color: #175c50;
-      }
-    }
-        /* Light appearance and simpler typography */
-    @media screen {
-      :root {
-        color-scheme: light;
-
-        --background: #f5f7fb;
-        --surface: #ffffff;
-        --surface-alt: #edf3ff;
-        --text: #17243b;
-        --muted: #48566b;
-        --accent: #1d4ed8;
-        --accent-hover: #173ea5;
-        --border: #ccd6e5;
-        --radius: 8px;
-        --max-width: 1080px;
-      }
-
-      body {
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.7;
-      }
-
-      h1,
-      h2,
-      h3 {
-        letter-spacing: normal;
-      }
-
-      h1 {
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(2.6rem, 6vw, 4rem);
-        font-weight: 700;
-        line-height: 1.15;
-      }
-
-      h2 {
-        font-size: clamp(1.7rem, 4vw, 2rem);
-        font-weight: 700;
-      }
-
-      h3 {
-        font-size: 1.2rem;
-        font-weight: 700;
-        line-height: 1.35;
-      }
-
-      .eyebrow {
-        color: var(--muted);
-        font-size: 0.9rem;
-        font-weight: 600;
-        letter-spacing: normal;
-        text-transform: none;
-      }
-
-      .site-header {
-        background: var(--surface);
-      }
-
-      .brand {
-        font-weight: 700;
-      }
-
-      .nav-links a {
-        color: var(--text);
-      }
-
-      .nav-links a:hover {
-        color: var(--accent);
-        text-decoration: underline;
-      }
-
-      .hero {
-        padding-block: 64px 38px;
-      }
-
-      .button {
-        border-radius: 6px;
-        background: var(--surface);
-        color: var(--accent);
-        font-weight: 600;
-      }
-
-      .button:hover {
-        background: var(--surface-alt);
-        color: var(--accent-hover);
-      }
-
-      .button.primary,
-      .button.primary:hover {
-        color: #ffffff;
-      }
-
-      .tags li {
-        color: #254577;
-      }
-
-      .additional-project {
-        background: var(--surface);
-      }
-
-      .date {
-        color: var(--muted);
-        font-weight: 600;
-      }
-
-      .skip-link,
-      .skip-link:hover {
-        color: #ffffff;
-      }
-    }
-
-    @media screen and (max-width: 700px) {
-      .hero {
-        padding-block: 42px 26px;
       }
     }
   </style>
@@ -641,7 +561,8 @@
 
       <ul class="nav-links">
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience & Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#resume">CV</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -651,55 +572,192 @@
 
   <main id="main" class="container">
     <div id="home" class="hero">
-      <p class="eyebrow">Trier, Germany · NLP & Python</p>
+      <p class="eyebrow">Trier, Germany · Python · SQL · NLP &amp; Data Engineering</p>
 
       <h1>Bhanu Agarwal</h1>
 
       <p class="hero-subtitle">
-        M.Sc. Natural Language Processing student
-        at the University of Trier.
+        M.Sc. Natural Language Processing student at the University of Trier
+        (current average 1.7 across 50 ECTS).
       </p>
 
       <p class="hero-description">
-        I build Python projects for searching text, extracting
-        information, and analysing data. I am seeking internship
-        and working-student roles in NLP, applied AI, and data analysis
-        across Germany.
+        I build Python and SQL pipelines, retrieval-augmented generation (RAG)
+        applications, and multilingual text-evaluation benchmarks. Seeking
+        working-student and internship opportunities across Germany in
+        data engineering, applied NLP/GenAI, and data analytics.
       </p>
 
       <div class="actions">
         <a class="button primary" href="#projects">View projects</a>
         <a class="button" href="#resume">View CV</a>
-        <a class="button" href="mailto:bhanuagarwal841@gmail.com">
-          Contact me
-        </a>
+        <a class="button" href="mailto:bhanuagarwal841@gmail.com">Contact me</a>
       </div>
     </div>
 
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Selected projects</h2>
 
-      <article class="card featured">
-        <p class="eyebrow">Text processing & search</p>
+      <!-- Current / In-progress work -->
+      <div class="two-col">
+        <article class="card">
+          <p class="eyebrow">
+            Data engineering &amp; multilingual ABSA
+            <span class="badge badge-progress">In Progress</span>
+          </p>
+          <h3>Multilingual VoC &amp; ABSA Engine</h3>
+
+          <p class="muted">
+            Automated customer-feedback ETL, data-quality forensics, and
+            aspect-based sentiment benchmarking across 4 public datasets.
+          </p>
+
+          <ul>
+            <li>
+              Built an ETL and data-quality pipeline over ~193k review records
+              (M-ABSA, DimABSA 2026, GermEval 2017, Google Play): PII stripping,
+              896 regex repairs (0 malformed left), Unicode-safe BIO subword
+              alignment, 17/17 pytest.
+            </li>
+            <li>
+              Benchmarked TF-IDF, zero-shot GLiNER, Qwen2.5-3B, and fine-tuned
+              mmBERT (140M) / mDeBERTa (278M): M-ABSA 0.767 Micro-F1, DimABSA
+              Valence/Arousal r=0.870 / 0.664.
+            </li>
+            <li>
+              Exported fine-tuned mmBERT task heads to FP32 ONNX with
+              cosine 1.0000 parity vs PyTorch for low-latency CPU inference.
+            </li>
+          </ul>
+
+          <ul class="tags" aria-label="VoC technologies">
+            <li>Python</li>
+            <li>pandas</li>
+            <li>PyTorch</li>
+            <li>Hugging Face</li>
+            <li>scikit-learn</li>
+            <li>pytest</li>
+            <li>ONNX</li>
+          </ul>
+
+          <div class="actions">
+            <a
+              class="button"
+              href="https://github.com/bhanu613/voc-release-triage"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View repository ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">
+            Research case study · University of Trier
+            <span class="badge badge-progress">In Progress</span>
+          </p>
+          <h3>SemEval 2027 Task 9 — Subtask 1</h3>
+
+          <p class="muted">
+            Multilingual news-framing classification across Bulgarian, English,
+            Portuguese, and Russian paragraphs (14 frames + None).
+          </p>
+
+          <ul>
+            <li>
+              Completed data audit across 7,683 train / 2,267 dev paragraphs,
+              grouping 747 articles into 697 TF-IDF story clusters with
+              leak-free multi-label stratified 5-fold CV and official scorer
+              alignment.
+            </li>
+            <li>
+              Fine-tuned XLM-RoBERTa-large and mmBERT with target-preserving
+              512-token context and Dual ([CLS] + Target-Span) pooling;
+              combined with binary None gatekeeper and nested threshold
+              calibration to reach 0.598 Micro-F1 (from 0.471 TF-IDF).
+            </li>
+          </ul>
+
+          <ul class="tags" aria-label="SemEval technologies">
+            <li>Python</li>
+            <li>PyTorch</li>
+            <li>Hugging Face</li>
+            <li>scikit-learn</li>
+            <li>Multi-label evaluation</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Featured shipped project: Grounded RAG -->
+      <article class="card featured" style="margin-top: 20px;">
+        <p class="eyebrow">Retrieval-augmented generation · LLM APIs</p>
+        <h3>Grounded Job-Description RAG</h3>
+
+        <p>
+          A dual-runtime Python RAG application over job descriptions (local
+          Ollama and hosted Groq API) with strict abstention checks and
+          inspectable source highlighting.
+        </p>
+
+        <ul>
+          <li>
+            Built hybrid BM25 + dense retrieval (ChromaDB, RRF),
+            deterministic span-offset highlighting, strict abstention checks,
+            and session-isolated custom job ingestion in Streamlit.
+          </li>
+          <li>
+            Evaluated retrieval on 36 dev/held-out queries (1.00 Recall@3;
+            0.90 held-out MRR@10 vs 0.83 dense) and end-to-end answers
+            (25/30 hosted vs 23/30 local, 0 unsupported claims); verified with
+            97 unit tests.
+          </li>
+        </ul>
+
+        <ul class="tags" aria-label="Grounded RAG technologies">
+          <li>Python</li>
+          <li>ChromaDB</li>
+          <li>BM25</li>
+          <li>Ollama</li>
+          <li>Groq API</li>
+          <li>Streamlit</li>
+        </ul>
+
+        <div class="actions">
+          <a
+            class="button primary"
+            href="https://bhanu613-job-description-rag-app-5zz25i.streamlit.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Open live demo ↗</a>
+
+          <a
+            class="button"
+            href="https://github.com/bhanu613/job-description-rag"
+            target="_blank"
+            rel="noopener noreferrer"
+          >View code ↗</a>
+        </div>
+      </article>
+
+      <!-- Featured shipped project: JobFit -->
+      <article class="card featured" style="margin-top: 20px;">
+        <p class="eyebrow">Text processing &amp; hybrid search</p>
         <h3>JobFit Navigator</h3>
 
         <p>
-          A Python app for saving job listings, reviewing their
-          requirements, and searching a collection.
+          A Streamlit and SQLite workspace for job listings, profile evidence,
+          and source-linked review of English and German requirement wording.
         </p>
 
-        <ul class="project-points">
+        <ul>
           <li>
-            Built a Streamlit interface with SQLite storage for
-            listings, application status, and profile notes.
+            Built a Streamlit and SQLite workspace for job listings, profile
+            evidence, and source-linked review of supported English and German
+            requirement wording.
           </li>
           <li>
-            Added rule-based requirement matching and review notes
-            linked to the original listing text.
-          </li>
-          <li>
-            Implemented keyword, semantic, and hybrid search,
-            with location and work-type filters.
+            Combined BM25 and pretrained multilingual embedding search over
+            overlapping passages using reciprocal rank fusion (k=60), with
+            metadata filtering before ranking.
           </li>
         </ul>
 
@@ -717,7 +775,7 @@
             href="https://jobfit-navigator.streamlit.app/"
             target="_blank"
             rel="noopener noreferrer"
-          >Open demo ↗</a>
+          >Open live demo ↗</a>
 
           <a
             class="button"
@@ -727,69 +785,53 @@
           >View code ↗</a>
         </div>
 
-        <p class="small" style="margin-top: 14px;">
-          The demo uses fictional data in a temporary workspace.
-          Do not use it to store personal information.
+        <p class="small" style="margin-top: 12px;">
+          Demo uses fictional data in a temporary workspace. Do not store
+          personal information.
         </p>
 
-        <div class="screenshot-grid">
-          <figure>
-            <a
-              href="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/comparison-coordinated-requirements.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Open full-size JobFit requirement comparison screenshot"
-            >
-              <img
-                src="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/comparison-coordinated-requirements.png"
-                alt="JobFit requirement comparison showing Python and SQL requirements alongside profile notes."
-                loading="lazy"
-                decoding="async"
-              >
-            </a>
-
-            <figcaption>
-              Requirement comparison using test listings.
-              Select the image to enlarge.
-            </figcaption>
-          </figure>
-
-          <figure>
-            <a
-              href="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/search-bm25-aws.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Open full-size JobFit keyword search screenshot"
-            >
-              <img
-                src="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/search-bm25-aws.png"
-                alt="JobFit keyword search for AWS across saved job listings."
-                loading="lazy"
-                decoding="async"
-              >
-            </a>
-
-            <figcaption>
-              BM25 keyword search using test listings.
-              Select the image to enlarge.
-            </figcaption>
-          </figure>
-        </div>
-
         <details>
-          <summary>Technical details</summary>
+          <summary>Screenshots &amp; technical details</summary>
+
+          <div class="screenshot-grid">
+            <figure>
+              <a
+                href="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/comparison-coordinated-requirements.png"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/comparison-coordinated-requirements.png"
+                  alt="JobFit requirement comparison showing Python and SQL requirements alongside profile notes."
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
+              <figcaption>Requirement comparison using test listings.</figcaption>
+            </figure>
+
+            <figure>
+              <a
+                href="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/search-bm25-aws.png"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://raw.githubusercontent.com/bhanu613/jobfit-navigator/439e611ada61a923ffecb39c95a4234f47d901d7/docs/screenshots/search-bm25-aws.png"
+                  alt="JobFit keyword search for AWS across saved job listings."
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
+              <figcaption>BM25 keyword search using test listings.</figcaption>
+            </figure>
+          </div>
 
           <p>
-            Keyword search uses BM25. Semantic search uses a pretrained
-            multilingual Sentence Transformers model over overlapping
-            text passages. Hybrid search combines both rankings using
-            reciprocal rank fusion, with metadata filters applied
-            before ranking.
-          </p>
-
-          <p>
-            Requirement matching uses concept names, aliases, and
-            contextual rules for supported English and German wording.
+            Hybrid search combines BM25 and multilingual Sentence Transformers
+            rankings using reciprocal rank fusion with metadata filtering
+            before ranking. Requirement matching uses concept names, aliases,
+            and contextual rules for supported English and German wording.
           </p>
 
           <p>
@@ -807,69 +849,26 @@
           </p>
         </details>
       </article>
-      <article class="card" style="margin-top: 22px;">
-        <p class="eyebrow">Local question answering</p>
-        <h3>Job Description RAG</h3>
 
-        <p>
-          A local Python app that answers questions over 40 historical
-          job descriptions and lets users inspect the source passages.
-        </p>
-
-        <ul class="project-points">
-          <li>
-            Prepared and split descriptions into overlapping passages,
-            then indexed them in ChromaDB using nomic-embed-text.
-          </li>
-          <li>
-            Used Ollama with llama3.2:3b to generate answers from
-            retrieved passages and display them in Streamlit.
-          </li>
-          <li>
-            Added response-format and source-ID checks, and documented
-            answer reviews and observed errors.
-          </li>
-        </ul>
-
-        <ul class="tags" aria-label="RAG project technologies">
-          <li>Python</li>
-          <li>Ollama</li>
-          <li>ChromaDB</li>
-          <li>Streamlit</li>
-          <li>RAG</li>
-        </ul>
-
-        <div class="actions">
-          <a
-            class="button"
-            href="https://github.com/bhanu613/job-description-rag"
-            target="_blank"
-            rel="noopener noreferrer"
-          >Code, screenshots &amp; evaluation</a>
-        </div>
-      </article>
+      <!-- Additional projects -->
       <div class="project-grid">
         <article class="card">
-          <p class="eyebrow">NLP & evaluation</p>
+          <p class="eyebrow">NLP &amp; evaluation</p>
           <h3>Technical Skill Extraction</h3>
 
           <p>
-            Rule-based extraction of technical skills from
-            English IT job descriptions.
+            Rule-based extraction of technical skills from English IT job
+            descriptions.
           </p>
 
-          <ul class="project-points">
+          <ul>
             <li>
-              Built strict and alias-aware matchers using a
-              fixed 20-label skill lexicon.
+              Built strict and alias-aware lexicon matchers using a frozen
+              20-label skill lexicon.
             </li>
             <li>
-              Evaluated against manually annotated labels
-              using a reproducible 200/100 document split.
-            </li>
-            <li>
-              Improved micro-F1 from 0.862 to 0.984 on the
-              evaluation corpus, recovering 80 of 92
+              Used a reproducible 200/100 split and manually annotated gold
+              labels; raised micro-F1 from 0.862 to 0.984, recovering 80 of 92
               baseline false negatives.
             </li>
           </ul>
@@ -887,7 +886,7 @@
               href="https://github.com/bhanu613/alias-aware-technical-skill-extraction"
               target="_blank"
               rel="noopener noreferrer"
-            >Code & evaluation ↗</a>
+            >View code ↗</a>
           </div>
         </article>
 
@@ -896,22 +895,19 @@
           <h3>U.S. Amazon Customer Value Analytics</h3>
 
           <p>
-            Analysis of purchase and survey data to explore
-            customer behaviour and predict customer value.
+            Analysis of purchase and survey data to explore customer
+            behaviour and predict customer value.
           </p>
 
-          <ul class="project-points">
+          <ul>
             <li>
-              Contributed visualisations, dashboard support,
-              and business insights.
+              Contributed visualisations, dashboard support, and business
+              insights in a university group project.
             </li>
             <li>
-              Collaborated on customer-value classification
-              using purchase and survey data.
-            </li>
-            <li>
-              The team's tuned Gradient Boosting model achieved
-              0.920 ROC-AUC and 0.740 F1 on a held-out test set.
+              Collaborated on customer-value classification; the team's tuned
+              Gradient Boosting model reached 0.920 ROC-AUC and 0.740 F1 on a
+              held-out test set.
             </li>
           </ul>
 
@@ -939,9 +935,9 @@
         <h3>Road Lane Detection</h3>
 
         <p class="muted">
-          A classical OpenCV pipeline using Canny edges,
-          region-of-interest masking, and Hough transforms to
-          overlay detected lane lines on driving-video frames.
+          Classical OpenCV pipeline using Canny edges, region-of-interest
+          masking, and Hough transforms to overlay detected lane lines on
+          driving footage.
         </p>
 
         <p>
@@ -967,12 +963,13 @@
 
         <ul>
           <li>
-            Fixed software bugs and implemented logic specified
-            by senior developers.
+            Debugged and resolved software defects in an existing codebase,
+            tracing reported issues and implementing logic against senior
+            developers' specifications.
           </li>
           <li>
-            Labelled and segmented customer reviews for a
-            sentiment-classification project.
+            Labelled and segmented customer reviews, maintaining consistent
+            annotation across the dataset.
           </li>
         </ul>
       </article>
@@ -983,72 +980,66 @@
 
       <div class="card education-list">
         <article class="education-item">
-          <p class="date">April 2025 – present</p>
+          <p class="date">04/2025 – present</p>
           <h3>M.Sc. Natural Language Processing</h3>
           <p class="muted">University of Trier, Germany</p>
+          <p>Current average: 1.7 across 50 ECTS of passed examinations.</p>
         </article>
 
         <article class="education-item">
-          <h3>Master's studies in Data Science</h3>
-          <p class="muted">FAU Erlangen-Nürnberg, Germany</p>
-          <p>
-            Transferred to Trier to specialise in
-            Natural Language Processing.
-          </p>
+          <p class="date">10/2023 – 03/2025</p>
+          <h3>M.Sc. Data Science</h3>
+          <p class="muted">University of Erlangen-Nürnberg (FAU), Germany</p>
+          <p>Transferred to Trier to specialise in Natural Language Processing.</p>
         </article>
 
         <article class="education-item">
-          <p class="date">July 2019 – May 2023</p>
+          <p class="date">07/2019 – 05/2023</p>
           <h3>B.Tech. Computer Science and Engineering</h3>
-          <p class="muted">
-            Vellore Institute of Technology, India
-          </p>
+          <p class="muted">Vellore Institute of Technology, India</p>
           <p>Final grade: 8.22/10.</p>
         </article>
       </div>
     </section>
 
     <section id="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Tools & methods</h2>
+      <h2 id="skills-heading">Technical skills</h2>
 
       <div class="skills-grid">
-        <article class="card skill-card">
-          <h3>Python applications</h3>
+        <article class="card">
+          <h3>Data engineering</h3>
           <p class="muted">
-            Python, Streamlit, SQLite, ChromaDB, Ollama,
-            Git, and GitHub.
+            SQL; SQLite schema/CRUD; ETL pipelines; pandas, NumPy; data
+            cleaning and validation; PII stripping; Unicode normalisation;
+            regex; reproducible evaluation.
           </p>
         </article>
 
-        <article class="card skill-card">
-          <h3>Text processing & search</h3>
+        <article class="card">
+          <h3>LLM, RAG &amp; ML</h3>
           <p class="muted">
-            Text normalisation, regular expressions, lexicon
-            matching, BM25, pretrained sentence embeddings,
-            hybrid search, and retrieval-augmented generation.
+            RAG; ChromaDB; Ollama; Groq API; BM25; Hugging Face Transformers;
+            PyTorch; scikit-learn; prompt engineering (basic); LLM benchmarking;
+            FP32 ONNX.
           </p>
         </article>
 
-        <article class="card skill-card">
-          <h3>Data analysis</h3>
+        <article class="card">
+          <h3>Programming &amp; tools</h3>
           <p class="muted">
-            pandas, NumPy, scikit-learn, exploratory analysis,
-            Matplotlib, and Seaborn.
+            Python; Git/GitHub; Streamlit; SQLite; Docker; pytest; ONNX;
+            Matplotlib; Seaborn; Power BI (basic); Excel.
           </p>
         </article>
 
-        <article class="card skill-card">
-          <h3>Evaluation</h3>
+        <article class="card">
+          <h3>Languages &amp; availability</h3>
           <p class="muted">
-            Manual annotation, precision, recall, F1,
-            error analysis, and classification metrics.
+            English: C1 | German: A1. Available for internship and
+            working-student opportunities across Germany.
           </p>
         </article>
       </div>
-
-      <p class="small" style="margin-top: 18px;">
-        Languages: English C1 · German A1
-      </p>
     </section>
 
     <section id="resume" aria-labelledby="resume-heading">
@@ -1056,10 +1047,14 @@
         <h2 id="resume-heading">CV</h2>
 
         <p class="muted">
-          My education, internship experience, selected projects,
-          and technical skills in one PDF.
+          Education, internship experience, selected projects, and technical
+          skills in one PDF.
         </p>
 
+        <!--
+          If you upload a newer PDF (e.g. general or data_engineering) into
+          this repo, update the two filenames below.
+        -->
         <div class="actions">
           <a
             class="button primary"
@@ -1082,8 +1077,8 @@
         <h2 id="contact-heading">Contact</h2>
 
         <p class="muted">
-          For internship, working-student, or project enquiries,
-          contact me by email or LinkedIn.
+          For internship, working-student, or project enquiries, contact me by
+          email or LinkedIn.
         </p>
 
         <p>
